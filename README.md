@@ -129,3 +129,8 @@
 - حزمة التوزيع: `apk/ALI_MUIZ_AL_SHALLAH_v1.5.0.apk` (versionCode 150) — موقّعة بنفس مفتاح 1.3.0.
 - حزمة 1.4.0 وتقاريرها حُذفت (لم تُوزَّع؛ الاتجاه الصحيح للدمج ثبت في 1.5.0).
 - رأجع `CHANGELOG_1.5.0.md` و`apk/BUILD_APK_1.5.0_AR.md`.
+
+## بناء APK (GitHub Actions)
+- يوجد workflow جاهز `.github/workflows/android.yml` (Capacitor، مصدر الويب هو مجلد `official/`) يبني `app-debug.apk` عند كل push إلى `main` ويرفعه كـ Artifact باسم `ALI-Proto-APK`.
+- التشغيل اليدوي: تبويب Actions ← Build Android APK ← Run workflow.
+- `preview.html` نسخة معاينة بملف واحد للاطّلاع دون تثبيت.
